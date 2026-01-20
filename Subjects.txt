@@ -1,0 +1,3 @@
+AIT101,Intro to Programming,L001
+AIT02,C programming,L4569
+AIT104,Python,L1002
